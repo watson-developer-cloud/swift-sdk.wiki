@@ -8,27 +8,25 @@ Our Dockerfile is pretty straight forward.
 FROM swiftdocker/swift:4.0
 ADD . /SwiftSDK
 WORKDIR /SwiftSDK
-RUN swift package resolve && swift package clean
+RUN rm -rf /SwiftSDK/.build/debug && swift package resolve && swift package clean
 CMD swift test
 ```
 `FROM` - The first line creates an image from the swiftdocker Swift version 4.0 base image.  
 `ADD` and `WORKDIR` - Then it creates a directory called SwiftSDK on the docker image, copies the working directory into the new directory, and starts the image from there.  
-`RUN` - Next it resolves any needed dependencies and cleans the project.  
+`RUN` - Next it deletes the .build/debug directory so that it's doesn't have any conflicts on the Docker Container while running the tests. Next it resolves any needed dependencies and cleans the project.  
 `CMD` - Finally it runs `swift test` that will run the Linux Tests. 
 
 ## Running the Tests
 The first step is to create a docker image from the `Dockerfile` we have in the swift-sdk directory. 
 
 1. Open your terminal and navigate to the `swift-sdk` directory.  
-2. Check to see if you have the `swift-sdk/.build/x86_64-unknown-linux/` directory. If you do, delete it before moving on to step 3.  
-3. Run `docker build -t swift-sdk-docker-image .` inside that directory.  
-4. Run `docker run swift-sdk-docker-image:latest`  
+2. Run `docker build -t swift-sdk-docker-image .` inside that directory.  
+3. Run `docker run swift-sdk-docker-image:latest`  
 
 ### Explanation
-Step 1 - You have to be in the directory with the Dockerfile in order to create the image  
-Step 2 - The run will fail if you copy this file over to the docker image.  
-Step 3 - Create the `swift-sdk-docker-image` locally on your machine.  
-Step 4 - Run the `swift-sdk-docker-image`.  
+Step 1 - You have to be in the directory with the Dockerfile in order to create the image    
+Step 2 - Create the `swift-sdk-docker-image` locally on your machine.  
+Step 3 - Run the `swift-sdk-docker-image`.  
 
 From there on you can make as many changes as you'd like.  
 Then to test your changes by running the Linux Tests, you need to run:   
