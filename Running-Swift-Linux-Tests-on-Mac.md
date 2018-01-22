@@ -26,7 +26,7 @@ The first step is to create a docker image from the `Dockerfile` we have in the 
 ### Explanation
 Step 1 - You have to be in the directory with the Dockerfile in order to create the image    
 Step 2 - Create the `swift-sdk-docker-image` locally on your machine.  
-Step 3 - Run the `swift-sdk-docker-image`.  
+Step 3 - Run the `swift-sdk-docker-image`. This will run the tests on the Docker container.  
 
 ### Re-running the Tests After Making Changes
 From there on you can make as many changes as you'd like.  
