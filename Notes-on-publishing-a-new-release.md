@@ -15,6 +15,10 @@ Some things that need to be done, roughly in the order they should happen:
 - [ ] Update CHANGELOG.md
 - [ ] Update version ids throughout (bump version?)
   - [ ] Source/RestKit/RestRequest.swift
+- [ ] Build docs and commit the updates
+    ```
+    Scripts/generate-documentation.sh
+    ```
 - [ ] Create a PR for the new release
   - [ ] PR description should include the hash for API definitions and SDK generator
 - [ ] When tests pass and PR review is complete, merge PR to master
