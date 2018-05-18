@@ -17,6 +17,7 @@ Some things that need to be done, roughly in the order they should happen:
   - [ ] Source/RestKit/RestRequest.swift
 - [ ] Build docs and commit the updates
     ```
+    rm -rf docs/swift-api/
     Scripts/generate-documentation.sh
     ```
 - [ ] Create a PR for the new release
@@ -28,7 +29,4 @@ Some things that need to be done, roughly in the order they should happen:
     ```
     Scripts/generate-binaries.sh
     ```
-- [ ] Build docs and push to ???
-    ```
-    Scripts/generate-documentation.sh
-    ```
+
