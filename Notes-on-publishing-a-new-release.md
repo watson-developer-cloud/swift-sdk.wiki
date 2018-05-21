@@ -28,10 +28,13 @@ Some things that need to be done, roughly in the order they should happen:
    git tag <release-id>
    git push --tags
    ```
-- [ ] Create Release in GitHub repo.  Copy text from Changelog into the description.
-- [ ] Create a zip of the framework, source.zip, and source.tgz and attach to the release.
-- [ ] Build binaries for Carthage download and push
+- [ ] Build the binaries for Carthage download
     ```
     Scripts/generate-binaries.sh
     ```
+- [ ] Create Release in GitHub repo.
+  - [ ] Copy text from Changelog into the description.
+  - [ ] Attach the `WatsonDeveloperCloud.framework.zip` built above to the release.
+- [ ] Publish the release.
+- [ ] Create and publish coverage report?
 
