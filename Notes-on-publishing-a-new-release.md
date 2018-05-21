@@ -28,7 +28,8 @@ Some things that need to be done, roughly in the order they should happen:
    git tag <release-id>
    git push --tags
    ```
-- [ ] Create Release in GitHub repo
+- [ ] Create Release in GitHub repo.  Copy text from Changelog into the description.
+- [ ] Create a zip of the framework, source.zip, and source.tgz and attach to the release.
 - [ ] Build binaries for Carthage download and push
     ```
     Scripts/generate-binaries.sh
