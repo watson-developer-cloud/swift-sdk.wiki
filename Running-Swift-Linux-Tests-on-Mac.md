@@ -10,5 +10,11 @@ docker run -i -t -v $(pwd):/root/swift-sdk swiftdocker/swift:4.1 /bin/bash
 cd ~/swift-sdk
 swift package resolve && swift package clean
 swift build
+```
+
+To run all tests:
+```
 swift test
 ```
+
+To run 
