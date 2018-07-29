@@ -12,9 +12,17 @@ swift package resolve && swift package clean
 swift build
 ```
 
-To run all tests:
+### To run all tests:
 ```
 swift test
 ```
 
-To run 
+### To run all tests for a service
+```
+swift test --specifier ConversationV1Tests.ConversationTests
+```
+
+### To run just one test
+```
+swift test --specifier ConversationV1Tests.ConversationTests/testMessageInvalidWorkspaceID
+```
