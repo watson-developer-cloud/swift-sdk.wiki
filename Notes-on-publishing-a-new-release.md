@@ -20,7 +20,7 @@ Some things that need to be done, roughly in the order they should happen:
   - [ ] Update the post-generation changes documentation as needed
 - [ ] Run the tests and make sure all are passing. Update tests as needed
 - [ ] Assess coverage. Add new tests as needed
-- [ ] Test on Linux. Update / add tests as needed
+- [ ] Test on Linux (see [[Running-Swift-Linux-Tests-on-Mac]]). Update / add tests as needed
   - [ ] Make sure the allTests array contains all the tests -- this is still manual
 - [ ] Update version-dates in tests to target date for release
   ```
