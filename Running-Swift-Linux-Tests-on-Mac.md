@@ -19,10 +19,10 @@ swift test
 
 ### To run all tests for a service
 ```
-swift test --specifier ConversationV1Tests.ConversationTests
+swift test --filter ConversationV1Tests.ConversationTests
 ```
 
 ### To run just one test
 ```
-swift test --specifier ConversationV1Tests.ConversationTests/testMessageInvalidWorkspaceID
+swift test --filter ConversationV1Tests.ConversationTests/testMessageInvalidWorkspaceID
 ```
