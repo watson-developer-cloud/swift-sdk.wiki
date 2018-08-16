@@ -31,10 +31,15 @@ Some things that need to be done, roughly in the order they should happen:
 - [ ] Update version ids throughout (bump version?)
   - [ ] README.md
   - [ ] Source/RestKit/RestRequest.swift
-- [ ] Build docs and commit the updates
+- [ ] Build docs and commit the updates to the `gh-pages` branch
     ```
-    rm -rf docs/swift-api/
     Scripts/generate-documentation.sh
+    git checkout gh-pages
+    cp -r gh-pages/* .
+    rm -rf gh-pages/
+    git clean -df
+    git add .
+    git commit
     ```
 - [ ] Create a PR for the new release
   - [ ] PR description should include the hash for API definitions and SDK generator
