@@ -49,9 +49,9 @@ Some things that need to be done, roughly in the order they should happen:
    git tag <release-id>
    git push --tags
    ```
-- [ ] Build the binaries for Carthage download
+- [ ] Release to Cocoapods, update version numbers, and build the binaries for Carthage download
     ```
-    Scripts/generate-binaries.sh
+    Scripts/release.sh
     ```
 - [ ] Create Release in GitHub repo.
   - [ ] Copy text from Changelog into the description.
