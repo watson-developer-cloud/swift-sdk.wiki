@@ -43,7 +43,7 @@ Some things that need to be done, roughly in the order they should happen:
     ```
 - [ ] Create a PR for the new release
   - [ ] PR description should include the hash for API definitions and SDK generator
-- [ ] When tests pass and PR review is complete, merge PR to master
+- [ ] When tests pass and PR review is complete, merge PR to the `develop` branch
 - [ ] Tag master commit with release id (Swift convention is to use lightweight tags) & push tag to github
    ```
    git tag <release-id>
@@ -53,6 +53,7 @@ Some things that need to be done, roughly in the order they should happen:
     ```
     Scripts/release.sh
     ```
+- [ ] Merge/rebase the `develop` branch into `master`
 - [ ] Create Release in GitHub repo.
   - [ ] Copy text from Changelog into the description.
   - [ ] Attach the `WatsonDeveloperCloud.framework.zip` built above to the release.
