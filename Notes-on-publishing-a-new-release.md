@@ -28,9 +28,6 @@ Some things that need to be done, roughly in the order they should happen:
   ```
 - [ ] Update Readme
 - [ ] Update CHANGELOG.md
-- [ ] Update version ids throughout (bump version?)
-  - [ ] README.md
-  - [ ] Source/RestKit/RestRequest.swift
 - [ ] Build docs and commit the updates to the `gh-pages` branch
     ```
     Scripts/generate-documentation.sh
