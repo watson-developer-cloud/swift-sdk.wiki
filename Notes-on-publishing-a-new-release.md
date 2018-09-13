@@ -37,6 +37,7 @@ Some things that need to be done, roughly in the order they should happen:
     git clean -df
     git add .
     git commit
+    git push
     ```
 - [ ] Create a PR for the new release
   - [ ] PR description should include the hash for API definitions and SDK generator
