@@ -42,10 +42,10 @@ Some things that need to be done, roughly in the order they should happen:
 - [ ] Create a PR for the new release
   - [ ] PR description should include the hash for API definitions and SDK generator
 - [ ] When tests pass and PR review is complete, merge PR to the `develop` branch
-- [ ] Tag master commit with release id (Swift convention is to use lightweight tags) & push tag to github
+- [ ] Tag most recent commit on `develop` with the new version number & push tag to Github
    ```
-   git tag <release-id>
-   git push --tags
+   git tag <release-version>
+   git push <release-version>
    ```
 - [ ] Release to Cocoapods, update version numbers, and build the binaries for Carthage download
     ```
