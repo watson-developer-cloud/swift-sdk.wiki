@@ -51,7 +51,7 @@ Some things that need to be done, roughly in the order they should happen:
     ```
     Scripts/release.sh
     ```
-- [ ] **Rebase** the `develop` branch into `master`. Develop should always be ahead, not behind, master.
+- [ ] **Rebase** the `develop` branch onto `master`. Develop should always be ahead, not behind, master.
 - [ ] Create Release in GitHub repo.
   - [ ] Copy text from Changelog into the description.
   - [ ] Attach the `WatsonDeveloperCloud.framework.zip` built above to the release.
