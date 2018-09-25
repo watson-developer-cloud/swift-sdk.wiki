@@ -45,7 +45,7 @@ Some things that need to be done, roughly in the order they should happen:
 - [ ] Tag most recent commit on `develop` with the new version number & push tag to Github
    ```
    git tag <release-version>
-   git push <release-version>
+   git push origin <release-version>
    ```
 - [ ] Release to Cocoapods, update version numbers, and build the binaries for Carthage download
     ```
