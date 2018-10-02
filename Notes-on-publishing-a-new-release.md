@@ -26,35 +26,10 @@ Some things that need to be done, roughly in the order they should happen:
   ```
   find Tests -type f -name '*.swift' | while read f; do sed -e 's/let version = "[0-9-]*"/let version = "2018-07-16"/' -i '' $f; done 
   ```
-- [ ] Update Readme
-- [ ] Update CHANGELOG.md
-- [ ] Build docs and commit the updates to the `gh-pages` branch
-    ```
-    Scripts/generate-documentation.sh
-    git checkout gh-pages
-    cp -r gh-pages/* .
-    rm -rf gh-pages/
-    git clean -df
-    git add .
-    git commit
-    git push
-    ```
 - [ ] Create a PR for the new release
   - [ ] PR description should include the hash for API definitions and SDK generator
 - [ ] When tests pass and PR review is complete, merge PR to the `develop` branch
-- [ ] Tag most recent commit on `develop` with the new version number & push tag to Github
-   ```
-   git tag <release-version>
-   git push origin <release-version>
-   ```
-- [ ] Release to Cocoapods, update version numbers, and build the binaries for Carthage download
-    ```
-    Scripts/release.sh
-    ```
 - [ ] **Rebase** the `develop` branch onto `master`. Develop should always be ahead, not behind, master.
-- [ ] Create Release in GitHub repo.
-  - [ ] Copy text from Changelog into the description.
-  - [ ] Attach the `WatsonDeveloperCloud.framework.zip` built above to the release.
-- [ ] Publish the release.
+- [ ] Wait for the Travis build on master to finish, and verify everything succeeded (including all deploy steps)
 - [ ] Create and publish coverage report?
 
