@@ -1,6 +1,4 @@
-Capturing some notes about generating a Swift SDK release here for the benefit of anyone that needs to do it in the future.
-
-Some things that need to be done, roughly in the order they should happen:
+Here is the general release process for the Swift SDK:
 
 - [ ] Starting on the `develop` branch, start a new side branch
   ```
