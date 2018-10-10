@@ -2,32 +2,23 @@ Capturing some notes about generating a Swift SDK release here for the benefit o
 
 Some things that need to be done, roughly in the order they should happen:
 
-- [ ] Determine the version of api-definitions to use for generation. Record git hash.
-- [ ] Determine the version of watson-swagger-codegen to use for generation. Record git hash.
-- [ ] Branch SDK from current master using release name as branch name.
+- [ ] Starting on the `develop` branch, start a new side branch
   ```
-  git checkout -b v0.30
+  git checkout -b release-x
   ```
-- [ ] Regenerate the SDK for all the services.
-  - [ ] git add any new models
-  - [ ] commit generated code
-- [ ] Update the xcodeproj for any new files
-  - [ ] Left-click > sort by name in Models folders
-- [ ] Reapply / perform the post-generation changes as documented in the SDK generator Wiki
-  ```
-  git show <hash of last hand-edit commit> | patch -p 1 —dry-run
-  ```
-  - [ ] Update the post-generation changes documentation as needed
-- [ ] Run the tests and make sure all are passing. Update tests as needed
-- [ ] Assess coverage. Add new tests as needed
-- [ ] Test on Linux (see [[Running-Swift-Linux-Tests-on-Mac]]). Update / add tests as needed
+- [ ] Regenerate the SDK using the [Swift generation wiki](https://github.ibm.com/MIL/watson-swagger-codegen/wiki/Demo-of-Swift-SDK-generation)
+- [ ] Perform the required post-generation changes (AKA hand-edits) using the [Swift post-generation wiki](https://github.ibm.com/MIL/watson-swagger-codegen/wiki/Swift-Post-Generation-Notes)
+- [ ] **Important**: Commit one change/update at a time using [commitizen](https://github.com/commitizen/cz-cli). In the "Scope" field, specify the service being updated, if applicable (`AssistantV2`, `LanguageTranslatorV3`, etc). This is important so that the automated release process (done by [semantic-release](https://github.com/semantic-release/semantic-release)) can automatically update the CHANGELOG and release notes with all of the changes that are being made in this release.
+- [ ] Run the tests for all updated services and make sure all are passing. Update tests as needed.
+- [ ] Assess coverage. Add new tests as needed.
+- [ ] Test on Linux (see [[Running-Swift-Linux-Tests-on-Mac]]). Update / add tests as needed.
   - [ ] Make sure the allTests array contains all the tests -- this is still manual
 - [ ] Update version-dates in tests to target date for release
   ```
   find Tests -type f -name '*.swift' | while read f; do sed -e 's/let version = "[0-9-]*"/let version = "2018-07-16"/' -i '' $f; done 
   ```
 - [ ] Create a PR for the new release
-  - [ ] PR description should include the hash for API definitions and SDK generator
+  - [ ] PR description should include the git commit hash for API definitions and SDK generator
 - [ ] When tests pass and PR review is complete, merge PR to the `develop` branch
 - [ ] **Rebase** the `develop` branch onto `master`. Develop should always be ahead, not behind, master.
 - [ ] Wait for the Travis build on master to finish, and verify everything succeeded (including all deploy steps)
