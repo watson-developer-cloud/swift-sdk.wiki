@@ -1,4 +1,4 @@
-Here is the general release process for the Swift SDK:
+Here is the general development and release process for the Swift SDK:
 
 - [ ] Starting on the `develop` branch, start a new side branch
   ```
