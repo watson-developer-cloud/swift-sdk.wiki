@@ -5,7 +5,8 @@ Install Docker. See the install instructions in the [Docker documentation](https
 ## Run
 
 From the root of the Swift SDK
-``` 
+```
+docker pull swift:4.2
 docker run -i -t -v $(pwd):/root/swift-sdk swiftdocker/swift:4.2 /bin/bash
 cd ~/swift-sdk
 swift package resolve && swift package clean
