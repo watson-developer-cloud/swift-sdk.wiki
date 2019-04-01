@@ -1,1 +1,1 @@
-Welcome to the Watson-iOS-SDK wiki!
+Welcome to the Watson Swift-SDK wiki!
