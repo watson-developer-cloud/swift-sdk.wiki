@@ -13,10 +13,15 @@ Here is the general development and release process for the Swift SDK:
 - [ ] Test on Linux (see [[Running-Swift-Linux-Tests-on-Mac]]). Update / add tests as needed.
   - [ ] Make sure the allTests array contains all the tests -- this is still done manually
 - [ ] Update Changelog with all significant changes in the release
+  - Run semantic-release with '--dry-run' to ensure that it will assign the appropriate new release number
 - [ ] Create a PR into master for the new release
   - [ ] PR description should include the git commit hash for API definitions and SDK generator
 - [ ] When tests pass and PR review is complete, merge PR to the `master` branch
 - [ ] Wait for the Travis build on master to finish, and verify that all parts of the deploy process succeeded (Github release, Cocoapods deployment, and API doc regeneration).
+- [ ] Collect and publish code coverage
 
 ## Verify
+- [ ] GitHub release: https://github.com/watson-developer-cloud/swift-sdk/releases
+- [ ] Cocoapods published: https://cocoapods.org/, search on "IBMWatson"
 - [ ] Docs published: http://watson-developer-cloud.github.io/swift-sdk/
+- [ ] Code Coverage report: 
