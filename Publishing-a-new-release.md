@@ -15,6 +15,9 @@ Here is the general development and release process for the Swift SDK:
   - [ ] Make sure the allTests array contains all the tests -- this is still done manually
 - [ ] Update Changelog with all significant changes in the release
   - Run semantic-release with '--dry-run' to ensure that it will assign the appropriate new release number
+    ```
+    semantic-release -b develop  --dry-run
+    ```
 - [ ] Create a PR into master for the new release
   - [ ] PR description should include the git commit hash for API definitions and SDK generator
 - [ ] When tests pass and PR review is complete, merge PR to the `master` branch
