@@ -18,6 +18,7 @@ Here is the general development and release process for the Swift SDK:
     ```
     semantic-release -b develop  --dry-run
     ```
+  - Or use `https://github.com/CookPete/auto-changelog`
 - [ ] Create a PR into master for the new release
   - [ ] PR description should include the git commit hash for API definitions and SDK generator
 - [ ] When tests pass and PR review is complete, merge PR to the `master` branch
