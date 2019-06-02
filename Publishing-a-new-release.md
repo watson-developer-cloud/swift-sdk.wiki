@@ -7,6 +7,11 @@ Here is the general development and release process for the Swift SDK:
 - [ ] Regenerate the SDK using the [Swift generation wiki](https://github.ibm.com/MIL/watson-swagger-codegen/wiki/Demo-of-Swift-SDK-generation)
 - [ ] Perform the required post-generation changes (AKA hand edits) using the [Swift post-generation wiki](https://github.ibm.com/MIL/watson-swagger-codegen/wiki/Swift-Post-Generation-Notes)
   - [ ] Update post-generation changes wiki as appropriate
+- [ ] Update dependencies to latest versions
+  ```
+  carthage update
+  ```
+  - [ ] Update `Package.swift` accordingly
 - [ ] Update version-dates in tests to target date for release
   - `Tests/TestUtilities.swift`
 - [ ] Run the tests for all updated services and make sure all are passing. Update tests as needed.
